@@ -16,8 +16,8 @@
   "data_quality": {
     "total_data_points": 1,
     "data_completeness": 100.0,
-    "last_updated": "2026-12-15T15:45:00.455073+05:30",
-    "data_age_minutes": 0.3
+    "last_updated": "2026-12-15T15:55:57.076197+05:30",
+    "data_age_minutes": 0.2
   },
-  "generated_at": "2026-12-15T15:45:15.625640+05:30"
+  "generated_at": "2026-12-15T15:56:11.740431+05:30"
 }
