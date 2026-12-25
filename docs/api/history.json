@@ -6,21 +6,21 @@
       "unit": "per gram",
       "purity": "24K",
       "location": "Kerala",
-      "timestamp": "2026-12-25T17:57:03.398994+05:30",
-      "ist_time": "2026-12-25T17:57:03.398994+05:30",
+      "timestamp": "2026-12-25T18:52:52.920369+05:30",
+      "ist_time": "2026-12-25T18:52:52.920369+05:30",
       "source": "https://www.goodreturns.in/gold-rates/kerala.html",
       "success": true,
-      "market_period": "ACTIVE_TRADING",
+      "market_period": "EVENING_UPDATE",
       "is_weekend": false
     }
   ],
   "metadata": {
     "total_entries": 1,
     "date_range": {
-      "oldest": "2026-12-25T17:57:03.398994+05:30",
-      "newest": "2026-12-25T17:57:03.398994+05:30"
+      "oldest": "2026-12-25T18:52:52.920369+05:30",
+      "newest": "2026-12-25T18:52:52.920369+05:30"
     },
-    "api_generated_at": "2026-12-25T17:57:11.410001+05:30",
+    "api_generated_at": "2026-12-25T18:53:04.813295+05:30",
     "data_points_last_24h": 1,
     "average_update_interval_minutes": null
   }
