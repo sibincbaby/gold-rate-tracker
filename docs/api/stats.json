@@ -1,23 +1,23 @@
 {
-  "current": 12529.0,
+  "current": 12600.0,
   "statistics": {
-    "highest": 12529.0,
-    "lowest": 12529.0,
-    "average": 12529.0,
-    "median": 12529.0,
+    "highest": 12600.0,
+    "lowest": 12600.0,
+    "average": 12600.0,
+    "median": 12600.0,
     "volatility": 0.0
   },
   "trends": {
     "last_24h_change": 0,
     "last_hour_change": 0,
-    "daily_high": 12529.0,
-    "daily_low": 12529.0
+    "daily_high": 12600.0,
+    "daily_low": 12600.0
   },
   "data_quality": {
     "total_data_points": 1,
     "data_completeness": 100.0,
-    "last_updated": "2026-12-31T03:04:40.242799+05:30",
-    "data_age_minutes": 0.1
+    "last_updated": "2026-12-31T12:34:15.191993+05:30",
+    "data_age_minutes": 0.2
   },
-  "generated_at": "2026-12-31T03:04:48.391132+05:30"
+  "generated_at": "2026-12-31T12:34:28.052186+05:30"
 }
